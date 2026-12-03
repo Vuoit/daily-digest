@@ -1,5 +1,3 @@
-/* Styles for index.html */
-
 * { box-sizing: border-box; }
 
 body {
@@ -9,7 +7,6 @@ body {
   color: #222;
 }
 
-/* Wrapper: holds the whole page and sets out the grid from the wireframe */
 #wrapper {
   max-width: 1000px;
   margin: 20px auto;
@@ -23,7 +20,6 @@ body {
     "footer  footer";
 }
 
-/* Logo (top left) */
 #logo {
   grid-area: logo;
   display: flex;
@@ -38,7 +34,6 @@ body {
 
 #logo img { max-width: 100%; max-height: 80px; }
 
-/* Navigation bar (top right) */
 #nav {
   grid-area: nav;
   display: flex;
@@ -61,16 +56,15 @@ body {
   font-weight: bold;
 }
 
-#nav a:hover { color: #1a73e8; }
+#nav a:hover,
+#nav a.active { color: #1a73e8; }
 
-/* Text from client (left column) */
 #content {
   grid-area: content;
   padding: 20px;
   border-right: 1px solid #ccc;
 }
 
-/* Two images stacked (right column) */
 #images { grid-area: images; }
 
 #images img {
@@ -82,7 +76,6 @@ body {
 
 #images img + img { border-top: 1px solid #ccc; }
 
-/* Footer (full width) */
 #footer {
   grid-area: footer;
   padding: 15px;
@@ -91,7 +84,6 @@ body {
   border-top: 1px solid #ccc;
 }
 
-/* Phones: stack everything in one column */
 @media (max-width: 700px) {
   #wrapper {
     margin: 0;
